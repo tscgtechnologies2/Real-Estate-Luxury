@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#1E1E22"/>
+    </linearGradient>
+    <linearGradient id="goldAcc1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8B6B23"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="500" fill="url(#bgGrad1)"/>
+  <rect width="400" height="500" fill="url(#glow1)"/>
+  
+  <!-- Architectural Geometric Lines -->
+  <line x1="40" y1="0" x2="40" y2="500" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="1"/>
+  <line x1="360" y1="0" x2="360" y2="500" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="1"/>
+  <circle cx="200" cy="220" r="140" fill="none" stroke="#D4AF37" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6"/>
+  
+  <!-- Stylized Sculptural Silhouette (Editorial Art Bust) -->
+  <g transform="translate(100, 110)">
+    <!-- Shoulders & Coat -->
+    <path d="M-30,360 L-10,240 C10,210 40,200 70,200 L130,200 C160,200 190,210 210,240 L230,360 Z" fill="#1A1A1D" stroke="url(#goldAcc1)" stroke-width="1.5" stroke-opacity="0.6"/>
+    <!-- Collar details -->
+    <path d="M60,200 L100,280 L140,200" fill="none" stroke="url(#goldAcc1)" stroke-width="1" stroke-opacity="0.4"/>
+    <polygon points="100,210 108,240 92,240" fill="url(#goldAcc1)" opacity="0.5"/>
+    
+    <!-- Neck & Head Silhouette -->
+    <path d="M75,200 L78,150 C70,140 68,125 70,110 C68,95 72,70 90,55 C100,45 115,42 125,48 C142,58 145,80 142,105 C144,120 142,135 132,150 L135,200 Z" fill="#232328" stroke="url(#goldAcc1)" stroke-width="1.5"/>
+    
+    <!-- Editorial Gold Geometric Highlights on Face -->
+    <path d="M100,50 L100,145 M85,85 L115,85" stroke="url(#goldAcc1)" stroke-width="0.75" opacity="0.3"/>
+    <circle cx="100" cy="95" r="35" fill="none" stroke="url(#goldAcc1)" stroke-width="0.75" opacity="0.25"/>
+  </g>
+  
+  <!-- Frame Border & Corner Accents -->
+  <rect x="20" y="20" width="360" height="460" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="1"/>
+  <path d="M20,40 L20,20 L40,20" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M360,20 L380,20 L380,40" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M380,460 L380,480 L360,480" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M40,480 L20,480 L20,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  
+  <text x="200" y="450" font-family="'Cinzel', serif" font-size="11" font-weight="600" letter-spacing="4" fill="#D4AF37" text-anchor="middle" opacity="0.8">PRINCIPAL ADVISOR</text>
+</svg>

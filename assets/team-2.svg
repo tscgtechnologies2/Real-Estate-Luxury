@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161618"/>
+      <stop offset="100%" stop-color="#222226"/>
+    </linearGradient>
+    <linearGradient id="goldAcc2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C158"/>
+      <stop offset="100%" stop-color="#997A2E"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#161618" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="400" height="500" fill="url(#bgGrad2)"/>
+  <rect width="400" height="500" fill="url(#glow2)"/>
+  
+  <!-- Architectural Grid & Diamond -->
+  <polygon points="200,80 320,220 200,360 80,220" fill="none" stroke="#D4AF37" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="0" y1="220" x2="400" y2="220" stroke="#D4AF37" stroke-opacity="0.08" stroke-width="1"/>
+  
+  <!-- Stylized Editorial Sculpture Profile -->
+  <g transform="translate(100, 110)">
+    <path d="M-20,360 L0,245 C15,215 45,205 75,205 L125,205 C155,205 185,215 200,245 L220,360 Z" fill="#1C1C20" stroke="url(#goldAcc2)" stroke-width="1.5" stroke-opacity="0.65"/>
+    <path d="M70,205 L100,270 L130,205" fill="none" stroke="url(#goldAcc2)" stroke-width="1" stroke-opacity="0.4"/>
+    
+    <path d="M80,205 L82,155 C72,142 70,125 72,110 C74,90 82,68 100,55 C112,46 128,48 136,58 C148,72 148,95 142,115 C138,130 136,142 128,155 L130,205 Z" fill="#25252A" stroke="url(#goldAcc2)" stroke-width="1.5"/>
+    <polygon points="100,65 120,95 100,125 80,95" fill="none" stroke="url(#goldAcc2)" stroke-width="0.75" opacity="0.3"/>
+  </g>
+  
+  <rect x="20" y="20" width="360" height="460" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="1"/>
+  <path d="M20,40 L20,20 L40,20" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M360,20 L380,20 L380,40" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M380,460 L380,480 L360,480" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M40,480 L20,480 L20,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  
+  <text x="200" y="450" font-family="'Cinzel', serif" font-size="11" font-weight="600" letter-spacing="4" fill="#D4AF37" text-anchor="middle" opacity="0.8">SENIOR CONSULTANT</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad4" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#202025"/>
+    </linearGradient>
+    <linearGradient id="goldAcc4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="400" height="500" fill="url(#bgGrad4)"/>
+  <rect width="400" height="500" fill="url(#glow4)"/>
+  
+  <!-- Architectural Hexagonal Lines -->
+  <polygon points="200,60 330,135 330,285 200,360 70,285 70,135" fill="none" stroke="#D4AF37" stroke-opacity="0.12" stroke-width="1"/>
+  
+  <g transform="translate(100, 110)">
+    <path d="M-30,360 L-10,242 C10,212 40,202 70,202 L130,202 C160,202 190,212 210,242 L230,360 Z" fill="#1A1A1E" stroke="url(#goldAcc4)" stroke-width="1.5" stroke-opacity="0.6"/>
+    <path d="M60,202 L100,285 L140,202" fill="none" stroke="url(#goldAcc4)" stroke-width="1" stroke-opacity="0.4"/>
+    
+    <path d="M76,202 L78,152 C70,140 68,124 70,108 C68,92 73,68 91,54 C101,45 116,43 126,49 C142,59 144,82 141,106 C143,121 141,136 131,152 L133,202 Z" fill="#232328" stroke="url(#goldAcc4)" stroke-width="1.5"/>
+    <circle cx="100" cy="95" r="38" fill="none" stroke="url(#goldAcc4)" stroke-width="0.75" opacity="0.25"/>
+  </g>
+  
+  <rect x="20" y="20" width="360" height="460" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="1"/>
+  <path d="M20,40 L20,20 L40,20" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M360,20 L380,20 L380,40" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M380,460 L380,480 L360,480" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M40,480 L20,480 L20,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  
+  <text x="200" y="450" font-family="'Cinzel', serif" font-size="11" font-weight="600" letter-spacing="4" fill="#D4AF37" text-anchor="middle" opacity="0.8">PORTFOLIO SPECIALIST</text>
+</svg>
